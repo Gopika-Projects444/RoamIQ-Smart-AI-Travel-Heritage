@@ -1,0 +1,17 @@
+# Python / FastAPI
+backend/.venv/
+backend/.env
+**/__pycache__/
+*.pyc
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# Legacy template subfolder
+Travel_Management_Portal/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
